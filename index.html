@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CS2 AI Aimbot Download for Windows | External YOLO Aim & Triggerbot</title>
+
+<meta name="description" content="Download CS2 AI Aimbot for Windows. External YOLO vision detection, triggerbot, aim assist, CUDA acceleration, and no injection. Works with Counter-Strike 2.">
+
+<meta name="keywords" content="CS2 AI Aimbot, CS2 Aimbot Download, Counter-Strike 2 Aimbot, YOLO Aimbot, External CS2 Aimbot, Triggerbot, CS2 Aim Assist">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="CS2 AI Aimbot">
+<meta name="theme-color" content="#030712">
+
+<link rel="canonical" href="https://cs2-ai-aim-assist.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="CS2 AI Aimbot Download for Windows">
+<meta property="og:description" content="External YOLO vision aimbot and triggerbot for Counter-Strike 2. No injection, GPU-accelerated.">
+<meta property="og:url" content="https://cs2-ai-aim-assist.github.io/">
+<meta property="og:image" content="https://cs2-ai-aim-assist.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CS2 AI Aimbot Download">
+<meta name="twitter:description" content="Vision-based external aim assist for Counter-Strike 2.">
+<meta name="twitter:image" content="https://cs2-ai-aim-assist.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"CS2 AI Aimbot",
+  "applicationCategory":"GameApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"CS2 AI Aimbot is an external vision-based aimbot and triggerbot for Counter-Strike 2 using YOLO detection.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://cs2-ai-aim-assist.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#030712;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#06b6d435,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#3b82f635,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(3,7,18,.8);
+  border-bottom:1px solid rgba(6,182,212,.15);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#22d3ee,#3b82f6);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#a5f3fc;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#0891b2,#2563eb);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(8,145,178,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#22d3ee,#3b82f6);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#0891b2,#2563eb);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(8,145,178,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#06b6d4;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+  background:linear-gradient(to right,#22d3ee,#3b82f6);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.stat-card p{
+  color:#94a3b8;
+  font-size:0.9rem;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#06b6d4;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+  color:#67e8f9;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:rgba(6,182,212,.15);
+}
+
+.step h3{
+  margin-bottom:12px;
+  font-size:1.1rem;
+  color:#67e8f9;
+}
+
+.step p{
+  color:#cbd5e1;
+  font-size:0.95rem;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#67e8f9;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(6,182,212,.15);
+  text-align:center;
+  color:#64748b;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#0891b2,#2563eb);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(8,145,178,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+CS2 AI Aimbot
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://a777.lt/YGnnto" class="download-btn">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">CS2 AI Aimbot</span><br>
+For Windows
+</h1>
+
+<p>
+CS2 AI Aimbot is an external vision-based aim assist and triggerbot for Counter-Strike 2. It uses YOLO models to detect enemies from screen pixels, then applies precise mouse movement and trigger activation when your crosshair aligns. No injection, no memory reading — everything runs outside the game process with CUDA-accelerated inference.
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://a777.lt/YGnnto" class="btn primary">
+Download CS2 AI Aimbot
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>External</h3>
+<p>No Injection Required</p>
+</div>
+
+<div class="stat-card">
+<h3>CUDA</h3>
+<p>GPU-Accelerated Inference</p>
+</div>
+
+<div class="stat-card">
+<h3>Triggerbot</h3>
+<p>Auto-Fire on Target</p>
+</div>
+
+<div class="stat-card">
+<h3>Windows</h3>
+<p>Windows 10 & 11 Support</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+CS2 AI Aimbot Features
+</h2>
+
+<p class="section-sub">
+CS2 AI Aimbot combines YOLO vision detection with external triggerbot and aim assist, giving you a complete external pipeline for Counter-Strike 2.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>YOLO Enemy Detection</h3>
+
+<p>
+Trained YOLOv8 or YOLOv11 models detect enemy players from screen captures. Green bounding boxes mark detected targets, and aim points are calculated in real time.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>External Triggerbot</h3>
+
+<p>
+When your crosshair enters the target's bounding box, the triggerbot fires automatically. Configurable x/y thresholds let you control how tight the trigger zone is.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Smooth Aim Assist</h3>
+
+<p>
+Aim snaps to the closest detected target when you hold the aim key. Movement speed and smoothing are configurable for a natural feel.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>CUDA Acceleration</h3>
+
+<p>
+GPU inference through PyTorch or ONNX Runtime with CUDA support keeps detection latency low. Sub-20ms response on modern NVIDIA hardware.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>External Overlay</h3>
+
+<p>
+A transparent overlay draws detection boxes, aim points, and status indicators. Runs independently of the game window and does not interact with its rendering.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Configurable Hotkeys</h3>
+
+<p>
+Bind aim, trigger, and toggle functions to any key. Adjust detection confidence, aim speed, and target selection mode from the overlay menu.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+What Is CS2 AI Aimbot?
+</h2>
+
+<p class="section-sub">
+CS2 AI Aimbot is an external computer vision tool that detects enemies in Counter-Strike 2 and controls your mouse and trigger. It is designed for users who want to explore AI-based aim assist techniques in a controlled environment.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Vision-Based Aim Assist</h3>
+
+<p>
+The tool captures your screen, runs a YOLO model to find enemies, and moves the mouse toward the closest target when you activate aim assist.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Built for Windows</h3>
+
+<p>
+CS2 AI Aimbot runs on Windows 10 and Windows 11. It requires .NET 8 or Python 3.8+ depending on the build, plus a DirectX 11 compatible GPU.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>External by Design</h3>
+
+<p>
+No DLL injection, no game memory access. The tool reads screen pixels and uses standard input APIs to move the mouse and click.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">
+How To Install CS2 AI Aimbot
+</h2>
+
+<p class="section-sub">
+Follow these steps to set up CS2 AI Aimbot on your Windows PC. A CUDA-capable GPU is strongly recommended.
+</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Install Dependencies</h3>
+
+<p>
+Install .NET 8 SDK or Python 3.8+ depending on your build. Install CUDA Toolkit for GPU inference. Verify your GPU drivers are current.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Configure The Model</h3>
+
+<p>
+Place your trained YOLO model in the models directory. Set screen resolution and sensitivity in the config file.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Launch The Overlay</h3>
+
+<p>
+Run the external overlay as Administrator. It will initialize CUDA and load the model. Ensure the overlay detects your CS2 window.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Calibrate & Test</h3>
+
+<p>
+Bind your aim and trigger keys, adjust thresholds, and test in an offline match with bots before using it in live games.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Why CS2 AI Aimbot Is Popular
+</h2>
+
+<p class="section-sub">
+External vision-based aim assist has become the preferred approach for users who want tools that do not interact with game memory.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>No Injection</h3>
+
+<p>
+Because the tool runs entirely outside the game process, it avoids the DLL injection and memory access patterns of traditional cheats.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Fast Response</h3>
+
+<p>
+CUDA-accelerated inference keeps detection under 20ms on modern GPUs, fast enough for CS2's fast-paced engagements.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Active Community</h3>
+
+<p>
+The vision-based aimbot community shares updated YOLO models, training datasets, and tuning guides for CS2.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Common CS2 AI Aimbot Problems
+</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Aimbot Not Detecting Enemies</h3>
+
+<p>
+Verify the YOLO model is loaded and the screen capture region matches your CS2 resolution. Lower the confidence threshold if detection is too strict.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Triggerbot Firing Too Early</h3>
+
+<p>
+Reduce the trigger threshold (x/y offset). A smaller threshold means the crosshair must be closer to the target center before firing.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>High Latency</h3>
+
+<p>
+Ensure CUDA is enabled and the model is running on GPU, not CPU. Update GPU drivers and close background applications that compete for GPU resources.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Is CS2 AI Aimbot Safe?
+</h2>
+
+<p class="section-sub">
+CS2 AI Aimbot runs externally and does not modify game files or read game memory. Users should understand how the tool works before using it.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>External Architecture</h3>
+
+<p>
+The tool captures screen frames and uses standard input APIs. It does not inject code into the game or read its memory.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Understand the Risks</h3>
+
+<p>
+Using aim assist tools may violate the game's terms of service. Users are responsible for understanding and accepting these risks.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Keep It Updated</h3>
+
+<p>
+YOLO models and inference libraries receive regular updates. Using the latest versions improves detection accuracy and stability.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">
+Is CS2 AI Aimbot free?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+The tool itself is open and free to use. You need to provide your own YOLO model and have compatible hardware for GPU inference.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does it work on Windows 11?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes. CS2 AI Aimbot supports Windows 10 and Windows 11 64-bit systems with a DirectX 11 compatible GPU.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does it require injection?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+No. The aimbot is fully external. It captures screen pixels and uses standard mouse and keyboard APIs without injecting into the CS2 process.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Can I use it with other games?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+The pipeline is generic, but detection accuracy depends on the YOLO model. You would need a model trained on the target game's characters.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Disclaimer
+</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>
+CS2 AI Aimbot is an independent third-party tool created for educational and research purposes. This website is not affiliated with, endorsed by, or associated with Valve Corporation.
+</p>
+
+<br>
+
+<p>
+Counter-Strike and CS2 are trademarks of Valve Corporation. Users are responsible for how they use this tool and for complying with the terms of service of any game they play.
+</p>
+
+<br>
+
+<p>
+The information provided on this website is for informational purposes only. Detection accuracy, performance, and compatibility may vary depending on hardware, model quality, and game updates.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 CS2 AI Aimbot. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://a777.lt/YGnnto">
+Download CS2 AI Aimbot
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
